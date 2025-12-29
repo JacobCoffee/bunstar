@@ -9,6 +9,8 @@
 A production-grade [Litestar](https://litestar.dev/) wrapper around Bun's native MySQL, PostgreSQL, and S3 support.
 Because sometimes you look at your Python API and think, "What if this could go *brrrr*?"
 
+![img.png](img.png)
+
 ## What is this?
 
 BunStar combines the elegance of Litestar with high-performance async database drivers to give you:
